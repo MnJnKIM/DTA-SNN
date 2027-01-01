@@ -4,7 +4,7 @@ Code for DTA training
 
 
 
-## Requirements
+## Requirements.  
 
 The environment for running this code has been tested and verified with the following versions:
 
